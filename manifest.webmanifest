@@ -1,5 +1,5 @@
 {
- "name": "Yusuf Ayan's Days",
+ "name": "Yusuf Ayaan's Days",
  "short_name": "Yusuf",
  "start_url": "./",
  "scope": "./",
@@ -8,12 +8,12 @@
  "theme_color": "#8e44ad",
  "icons": [
   {
-   "src": "icon-192.png",
+   "src": "icon-192-dome.png",
    "sizes": "192x192",
    "type": "image/png"
   },
   {
-   "src": "icon-512.png",
+   "src": "icon-512-dome.png",
    "sizes": "512x512",
    "type": "image/png",
    "purpose": "any maskable"
